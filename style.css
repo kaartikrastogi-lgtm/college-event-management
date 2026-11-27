@@ -1,0 +1,132 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+    color: #333;
+}
+
+/* Header */
+header {
+    background: #263b80;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+/* Events Section */
+.events {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 35px 20px;
+}
+
+.event-card {
+    background: white;
+    width: 300px;
+    padding: 22px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.event-card:hover {
+    transform: translateY(-5px);
+}
+
+.event-card h2 {
+    color: #263b80;
+    margin-bottom: 15px;
+}
+
+.event-card p {
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+/* Registration Section */
+.registration {
+    background: white;
+    max-width: 450px;
+    margin: 20px auto 40px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+}
+
+.registration h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #263b80;
+}
+
+form label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+form input,
+form select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+}
+
+form input:focus,
+form select:focus {
+    border-color: #263b80;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    background: #263b80;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #18285d;
+}
+
+#message {
+    text-align: center;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+
+    .events {
+        padding: 20px 15px;
+    }
+
+    .event-card {
+        width: 100%;
+    }
+
+    .registration {
+        margin: 20px 15px;
+        padding: 22px;
+    }
+
+}
